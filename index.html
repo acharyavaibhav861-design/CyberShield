@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield | Threat Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🛡 CYBER<span>SHIELD</span></div>
+  <nav>
+    <a href="#scanner">Scanner</a>
+    <a href="#manual">User Manual</a>
+    <a href="#safety">Safety Tips</a>
+    <a href="#history">History</a>
+  </nav>
+  <div class="settings">
+    <button id="languageBtn">ಕನ್ನಡ</button>
+    <button id="soundBtn">🔊 Sound ON</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="tag">● CYBERSECURITY PROTECTION SYSTEM</div>
+  <h1>YOUR DIGITAL WORLD.<br>
+    <span>OUR PROTECTION.</span>
+  </h1>
+  <p id="typing">Detect phishing. Identify threats. Stay protected.</p>
+  <a href="#scanner" class="main-btn">START SCANNING →</a>
+</section>
+
+<section class="scanner" id="scanner">
+  <h2>⚡ Smart Threat Scanner</h2>
+  <p>Scan a URL, QR code or screenshot.</p>
+
+  <div class="scan-card">
+    <label for="urlInput">Enter Website URL</label>
+    <input id="urlInput" type="text"
+      placeholder="https://example.com">
+
+    <div class="or">OR UPLOAD AN IMAGE</div>
+
+    <input type="file" id="imageInput"
+      accept="image/*">
+
+    <p class="small">
+      QR codes and screenshots containing links are supported.
+    </p>
+
+    <button id="scanBtn" class="scan-btn">
+      🔍 ANALYSE THREAT
+    </button>
+
+    <div id="scanStatus"></div>
+
+    <div class="scanner-line" id="scannerLine"></div>
+  </div>
+
+  <div id="result" class="result hidden">
+    <h2>SCAN REPORT</h2>
+
+    <div class="score-circle">
+      <span id="threatScore">0%</span>
+      <small>THREAT LEVEL</small>
+    </div>
+
+    <h3 id="riskLabel"></h3>
+
+    <div class="progress">
+      <div id="threatBar"></div>
+    </div>
+
+    <p>Threat: <strong id="threatValue">0%</strong></p>
+    <p>Estimated safe: <strong id="safeValue">100%</strong></p>
+
+    <h3>🔎 Suspicious Elements</h3>
+    <div id="details"></div>
+
+    <h3>🌐 Website Information</h3>
+    <div id="websiteInfo"></div>
+
+    <p class="warning">
+      ⚠ This is a preliminary heuristic analysis, not a
+      guarantee that a website is safe or malicious.
+    </p>
+  </div>
+</section>
+
+<section id="history">
+  <h2>📋 Scan History</h2>
+  <button id="clearHistory">Clear History</button>
+  <div id="historyList"></div>
+</section>
+
+<section id="manual">
+  <h2>📖 CyberShield User Manual</h2>
+  <div class="info-grid">
+    <article>
+      <h3>01. Check the domain</h3>
+      <p>Look for misspelled website names and unusual domains.</p>
+    </article>
+    <article>
+      <h3>02. Check HTTPS</h3>
+      <p>HTTPS encrypts communication, but does not prove that
+      a website is genuine.</p>
+    </article>
+    <article>
+      <h3>03. Avoid urgent messages</h3>
+      <p>Be careful with messages demanding immediate payment
+      or account verification.</p>
+    </article>
+    <article>
+      <h3>04. Check QR codes</h3>
+      <p>Never enter passwords or payment details on an
+      unexpected QR destination.</p>
+    </article>
+  </div>
+</section>
+
+<section id="safety">
+  <h2>🛡 Cyber Safety Centre</h2>
+  <div class="info-grid">
+    <article>
+      <h3>Never share OTP</h3>
+      <p>Never disclose OTP, PIN or banking passwords.</p>
+    </article>
+    <article>
+      <h3>Use two-factor authentication</h3>
+      <p>Enable additional account protection.</p>
+    </article>
+    <article>
+      <h3>Report cyber fraud</h3>
+      <p>In India, call 1930 and report at cybercrime.gov.in.</p>
+    </article>
+    <article>
+      <h3>Contact your bank</h3>
+      <p>If money is involved, immediately contact your bank
+      using its official contact details.</p>
+    </article>
+  </div>
+</section>
+
+<section id="assistant">
+  <h2>🤖 CyberShield AI Assistant</h2>
+  <p>Ask basic questions about cybersecurity.</p>
+  <input id="question" placeholder="Ask about phishing, OTP, QR scams...">
+  <button id="askBtn">ASK ASSISTANT</button>
+  <div id="answer"></div>
+</section>
+
+<footer>
+  <h3>🛡 CYBERSHIELD</h3>
+  <p>DETECT • ANALYSE • PROTECT</p>
+  <p>Stay alert. Stay safe. Stay protected.</p>
+  <small>Educational prototype – preliminary risk analysis only.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/jsqr/dist/jsQR.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
